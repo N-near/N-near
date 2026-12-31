@@ -28,7 +28,7 @@ coming back to it.
 
 - [bibliotheca-babel](https://github.com/N-near/bibliotheca-babel) — a
   keyboard-driven file manager TUI in Rust.
-- [net-anomaly-sentinel](https://github.com/N-near/net-anomaly-sentinel) — a
+- [net-anomaly-sentinel](https://github.com/N-near/net-anomaly-sentinel-) — a
   read-only CLI that scans logs and flags suspicious SSH activity, without
   executing commands on its own.
 
